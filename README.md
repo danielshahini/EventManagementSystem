@@ -1,3 +1,9 @@
+# EventManagementSystem
+Eventastic – Ein im 3. Semester entwickeltes Eventmanagement-System im Team. Enthält Login/Registrierung, Rollen- &amp; Profilverwaltung, Event- und Buchungsfunktionen (inkl. QR-Code Check-In/Out &amp; Deposit-Zahlung) mit Spring Boot, Spring Security und PostgreSQL (Docker).
+
+Das gesamte Projekt wurde in einem einzigen Commit auf GitHub hochgeladen, da es sich um ein Schulprojekt handelte. Ursprünglich lag der vollständige Verlauf in Azure DevOps, wurde aber nicht rechtzeitig auf GitHub gespiegelt.
+Um die Abgabe und Präsentation hier sauber zu dokumentieren, wurde daher alles auf einmal committet.
+
 # Getting Started
 
 ## Setup Instructions
@@ -18,4 +24,5 @@
    spring.datasource.url=jdbc:postgresql://localhost:5433/postgres-test-db
    # Change this line to ->
    spring.datasource.url=jdbc:postgresql://localhost:5432/postgres
+
     ```
