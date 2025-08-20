@@ -1,4 +1,4 @@
-# EventManagementSystem
+# EventManagementSystem CRUD
 Eventastic – Ein im 3. Semester entwickeltes Eventmanagement-System im Team. Enthält Login/Registrierung, Rollen- &amp; Profilverwaltung, Event- und Buchungsfunktionen (inkl. QR-Code Check-In/Out &amp; Deposit-Zahlung) mit Spring Boot, Spring Security und PostgreSQL (Docker).
 
 Das gesamte Projekt wurde in einem einzigen Commit auf GitHub hochgeladen, da es sich um ein Schulprojekt handelte. Ursprünglich lag der vollständige Verlauf in Azure DevOps, wurde aber nicht rechtzeitig auf GitHub gespiegelt.
@@ -34,5 +34,6 @@ Das gesamte Projekt wurde in einem einzigen Commit auf GitHub hochgeladen, da es
    spring.datasource.url=jdbc:postgresql://localhost:5432/postgres
 
     ```
+
 
 
