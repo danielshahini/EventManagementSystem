@@ -3,6 +3,15 @@ Eventastic – Ein im 3. Semester entwickeltes Eventmanagement-System im Team. E
 
 Das gesamte Projekt wurde in einem einzigen Commit auf GitHub hochgeladen, da es sich um ein Schulprojekt handelte. Ursprünglich lag der vollständige Verlauf in Azure DevOps, wurde aber nicht rechtzeitig auf GitHub gespiegelt.
 
+## Beispiel-User für das Projekt
+
+| Name/Email            | Password   | Rechte              |
+|------------------------|------------|---------------------|
+| eventorganizer@eo.com | Reader@123 | Event Organizer     |
+| bofo@bf.com           | Reader@123 | Back + Front Office |
+| customer@cu.com       | Reader@123 | Customer            |
+
+
 # Getting Started
 
 ## Setup Instructions
@@ -25,4 +34,5 @@ Das gesamte Projekt wurde in einem einzigen Commit auf GitHub hochgeladen, da es
    spring.datasource.url=jdbc:postgresql://localhost:5432/postgres
 
     ```
+
 
