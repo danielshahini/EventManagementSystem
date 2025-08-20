@@ -1,5 +1,6 @@
 package fhv.team11.project.ems.commons.validation.domain.handler;
 
+import fhv.team11.project.ems.commons.controller.error.RedirectionException;
 import fhv.team11.project.ems.commons.controller.error.handler.HandleRedirectException;
 import fhv.team11.project.ems.commons.validation.domain.error.BindingResultException;
 import lombok.extern.slf4j.Slf4j;
@@ -16,6 +17,13 @@ public class BindingResultExceptionHandler implements HandleRedirectException, I
         addBindingResultToRedirect(ex, redirectAttributes);
         addErrorMessagesToRedirect(ex.getErrorMessages(), redirectAttributes);
         log.error("Validation Exception occurred at: {} | BindingResult: {}", ex.getExceptionEndpoint(), ex.getBindingResult());
+        return getRedirect(ex.getRedirectEndpoint());
+    }
+
+    @ExceptionHandler(RedirectionException.class)
+    public String handleBindingResult(RedirectionException ex, RedirectAttributes redirectAttributes) {
+        addErrorMessagesToRedirect(ex.getErrorMessages(), redirectAttributes);
+        log.error("Redirect Exception occurred at: {} | ErrorMessages: {}", ex.getExceptionEndpoint(), ex.getErrorMessages());
         return getRedirect(ex.getRedirectEndpoint());
     }
 }

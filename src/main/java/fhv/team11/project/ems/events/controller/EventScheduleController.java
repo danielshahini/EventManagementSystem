@@ -2,6 +2,7 @@ package fhv.team11.project.ems.events.controller;
 
 import fhv.team11.project.ems.commons.validation.ValidationExceptionToBindingResultFactory;
 import fhv.team11.project.ems.commons.validation.domain.DomainValidatorFactory;
+import fhv.team11.project.ems.commons.validation.model.IModelAttributeName;
 import fhv.team11.project.ems.domain.commons.exception.DomainValidationException;
 import fhv.team11.project.ems.events.service.EventWizardService;
 import fhv.team11.project.ems.events.service.EventTemplateService;
@@ -67,6 +68,7 @@ public class EventScheduleController implements IHandleEventWizard {
                               HttpSession session) {
         //TODO: handle session cleanup and cleanup if user leaves boundaries of wizard with interceptors
         EventWizard eventWizard = getWizard(session);
+        session.removeAttribute(IModelAttributeName.getModelAttributeName(EventWizard.class));
 
         try {
             eventWizardService.createActiveEvent(eventWizard, templateId);

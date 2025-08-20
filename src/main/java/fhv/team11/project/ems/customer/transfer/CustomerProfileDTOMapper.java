@@ -1,7 +1,5 @@
 package fhv.team11.project.ems.customer.transfer;
 
-import fhv.team11.project.ems.commons.address.AddressDTOMapper;
-import fhv.team11.project.ems.commons.address.AddressDTOMapperImpl;
 import fhv.team11.project.ems.commons.address.AddressDTOMapperNew;
 import fhv.team11.project.ems.commons.mapper.IBiPresentationDomainMapper;
 import fhv.team11.project.ems.customer.CustomerProfileEntity;

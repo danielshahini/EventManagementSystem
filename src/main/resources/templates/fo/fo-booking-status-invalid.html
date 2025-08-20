@@ -11,6 +11,11 @@
     <th:block th:each="error : ${errors}">
         <p th:text="${error}"></p>
     </th:block>
+
+    <a role="button" th:href="@{/bookings/checkout(token=${token})}">
+        Check-Out
+    </a>
+
 </div>
 </body>
 </html>
